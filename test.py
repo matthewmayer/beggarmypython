@@ -46,3 +46,11 @@ beggarmypython.play(('---K---Q-KQAJ-----AAJ--J--',
 print("\nIncluding unique non-court cards:")
 beggarmypython.play(('---K---Q-KQAJ-----AAJ--J--',
                     '----------Q----KQ-J-----KA'), verbose=False, substituteValuesForNonCourtCards=True)
+
+print("\nChristopher Long 2026 (shortest possible cycle):")
+beggarmypython.play(('A---QK-A-----Q---Q-A---QK-',
+                    '-----J----J-K-J--AK-----J-'), verbose=False)
+
+print("\nIncluding unique non-court cards:")
+beggarmypython.play(('A---QK-A-----Q---Q-A---QK-',
+                    '-----J----J-K-J--AK-----J-'), verbose=False, substituteValuesForNonCourtCards=True)

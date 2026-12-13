@@ -6,6 +6,8 @@ This question has definitely not plagued scientists for millennia. However, in t
 
 In 2024, Brayden Casella finally found an infinite game. You can read about his methodology in [this paper](https://arxiv.org/abs/2403.13855).
 
+In 2026, Christopher Long found the shortest possible cycle, repeating after 38 turns and 6 tricks. More details are available in [his repository](https://github.com/long-mathematics/beggar-my-neighbour-period).
+
 Usage:
 
 ````
@@ -63,6 +65,12 @@ There were 1164 tricks
 Brayden Casella 2024:
 Starting hands: ---K---Q-KQAJ-----AAJ--J--/----------Q----KQ-J-----KA
 Game appears to be infinite, loop detected after 474 turns and 66 tricks
+- the loop is 440 turns and 62 tricks long
+
+Christopher Long 2026 (shortest possible cycle):
+Starting hands: A---QK-A-----Q---Q-A---QK-/-----J----J-K-J--AK-----J-
+Game appears to be infinite, loop detected after 43 turns and 7 tricks
+- the loop is 38 turns and 6 tricks long
 ````
 
 If you care about the non-court cards then you have to wait longer for the loop to occur. Passing the `substituteValuesForNonCourtCards` flag lets you quickly test this by replacing the - with greek and cyrillic letters.
@@ -70,6 +78,12 @@ If you care about the non-court cards then you have to wait longer for the loop 
 Including unique non-court cards:
 Starting hands: αβγKδεζQηKQAJθιλμνAAJξοJπρ/αβγδεζηθιλQμνξοKQπJρστυφKA
 Game appears to be infinite, loop detected after 33034 turns and 4654 tricks
+- the loop is 33000 turns and 4650 tricks long
+
+Including unique non-court cards (Christopher Long 2026):
+Starting hands: AαβγQKδAεζηθιQλμνQξAοπρQKσ/αβγδεJζηθιJλKμJνξAKοπρστJυ
+Game appears to be infinite, loop detected after 15053 turns and 2377 tricks
+- the loop is 15048 turns and 2376 tricks long
 ````
 
 We already knew about [alternate versions of the game](https://github.com/matthewmayer/beggarmypython/pull/5) that do not terminate, entering an infinite loop. For example the Italian game of Camicia uses a 40-card deck and no draw-4 cards (aces).
